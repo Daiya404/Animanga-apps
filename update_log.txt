@@ -1,8 +1,8 @@
 
 --- Scanning Anime ---
-  [+] New: Aniyomi: AnimePahe (v16.60)
+  [+] New: Aniyomi: AnimePahe (v16.61)
   [+] New: Aniyomi: AnimeKai (Unoriginal) (v16.14)
-  [+] New: Aniyomi: SushiAnimes (v14.4)
+  [+] New: Aniyomi: SushiAnimes (v16.5)
 
 --- Scanning Manga ---
     [!] Attempt 1/3 failed: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.min.json
@@ -15,12 +15,14 @@
   [+] New: Libgen (v1.4)
 
 --- Processing 5 unique extensions ---
-  [=] Skipped: Aniyomi: AnimePahe (v16.60) - already up to date
+  [↓] Downloading: Aniyomi: AnimePahe (v16.61)
   [=] Skipped: Aniyomi: AnimeKai (Unoriginal) (v16.14) - already up to date
-  [=] Skipped: Aniyomi: SushiAnimes (v14.4) - already up to date
+  [↓] Downloading: Aniyomi: SushiAnimes (v16.5)
   [=] Skipped: AnnasArchive (v1.6) - already up to date
   [=] Skipped: Libgen (v1.4) - already up to date
+  [−] Removing old version: eu.kanade.tachiyomi.animeextension.en.animepahe.v16.60.apk
+  [−] Removing old version: eu.kanade.tachiyomi.animeextension.pt.sushianimes.v14.4.apk
 
 ✓ Success! Total extensions: 5
-  - New/Updated: 0
-  - Unchanged: 5
+  - New/Updated: 2
+  - Unchanged: 3
